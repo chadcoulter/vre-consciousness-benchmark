@@ -1,0 +1,13 @@
+{
+  "seed": 42,
+  "max_concepts": 5000,
+  "operations": [
+    {"op": "tokenize", "text": "amber fox"},
+    {"op": "add", "text": "amber fox"},
+    {"op": "add", "text": "blue moon"},
+    {"op": "relate", "from": "amber fox", "to": "blue moon", "relation": "Similarity", "weight": 0.8},
+    {"op": "activate", "text": "amber fox", "initial": 1.0, "depth": 2},
+    {"op": "query", "text": "amber fox"},
+    {"op": "snapshot"}
+  ]
+}

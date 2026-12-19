@@ -1,5 +1,0 @@
-[
-  {"concept":"amber fox", "query":"amber fox", "relevant":["amber fox"]},
-  {"concept":"blue moon", "query":"blue", "relevant":["blue moon"]},
-  {"concept":"amber forest", "query":"amber", "relevant":["amber fox", "amber forest"]}
-]

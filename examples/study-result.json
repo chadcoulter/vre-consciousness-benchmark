@@ -1,0 +1,659 @@
+{
+  "seed": 42,
+  "events": [
+    {
+      "op": "tokenize",
+      "result": {
+        "cache_key": "1.40.2.5.90.0.6.60.24",
+        "concept": "amber fox",
+        "provenance": "FALLBACK",
+        "qminsky_params": {
+          "first_tokens": [
+            1,
+            40,
+            2,
+            5,
+            90
+          ],
+          "k": 1,
+          "m": 40,
+          "n_levels": 256,
+          "text": "amber fox"
+        },
+        "semantic_axis": {
+          "bucket_counts": {
+            "0": 5,
+            "1": 2,
+            "2": 2
+          },
+          "dominant_axis": 0,
+          "dominant_axis_name": "Stasis",
+          "flux_count": 2,
+          "mod3_tokens": [
+            1,
+            1,
+            2,
+            2,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "raw_tokens": [
+            1,
+            40,
+            2,
+            5,
+            90,
+            0,
+            6,
+            60,
+            24
+          ],
+          "stasis_count": 5,
+          "synthesis_count": 2,
+          "text": "amber fox"
+        },
+        "timestamp": "2026-12-19T21:43:05.000Z",
+        "tokenize_result": {
+          "count": 9,
+          "residues": [
+            [
+              1,
+              1,
+              2,
+              2,
+              0,
+              0,
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              2,
+              0,
+              0,
+              0,
+              1,
+              0,
+              4
+            ],
+            [
+              1,
+              5,
+              2,
+              5,
+              6,
+              0,
+              6,
+              4,
+              3
+            ],
+            [
+              1,
+              1,
+              2,
+              5,
+              12,
+              0,
+              6,
+              8,
+              11
+            ],
+            [
+              1,
+              6,
+              2,
+              5,
+              5,
+              0,
+              6,
+              9,
+              7
+            ],
+            [
+              1,
+              2,
+              2,
+              5,
+              14,
+              0,
+              6,
+              3,
+              5
+            ],
+            [
+              1,
+              17,
+              2,
+              5,
+              21,
+              0,
+              6,
+              14,
+              1
+            ],
+            [
+              1,
+              11,
+              2,
+              5,
+              3,
+              0,
+              6,
+              2,
+              24
+            ],
+            [
+              1,
+              9,
+              2,
+              5,
+              28,
+              0,
+              6,
+              29,
+              24
+            ]
+          ],
+          "tokens": [
+            1,
+            40,
+            2,
+            5,
+            90,
+            0,
+            6,
+            60,
+            24
+          ]
+        }
+      },
+      "text": "amber fox"
+    },
+    {
+      "op": "add",
+      "result": {
+        "activated_concepts": [
+          [
+            0,
+            1.0
+          ]
+        ],
+        "cache_key": "1.40.2.5.90.0.6.60.24",
+        "concept": "amber fox",
+        "concept_id": 0,
+        "metrics": {
+          "avg_degree": 0.0,
+          "clustering_coefficient": 0.0,
+          "edge_count": 0,
+          "node_count": 1,
+          "pattern_count": 0,
+          "timestamp": 1,
+          "total_activation": 1.0
+        },
+        "new_patterns": [],
+        "q_seeding_branches": [
+          {
+            "branch_id": 0,
+            "phase": 3.3084577756327804,
+            "probability": 0.9862067511978501,
+            "value": 1
+          },
+          {
+            "branch_id": 1,
+            "phase": 3.9990281594735193,
+            "probability": 0.71410580917526,
+            "value": 1
+          },
+          {
+            "branch_id": 2,
+            "phase": 0.21578228918172335,
+            "probability": 0.977078102593067,
+            "value": 1
+          }
+        ],
+        "semantic_axis": 0
+      },
+      "text": "amber fox"
+    },
+    {
+      "op": "add",
+      "result": {
+        "activated_concepts": [
+          [
+            1,
+            1.0
+          ]
+        ],
+        "cache_key": "2.30.21.5.0.40.60.60.50",
+        "concept": "blue moon",
+        "concept_id": 1,
+        "metrics": {
+          "avg_degree": 0.0,
+          "clustering_coefficient": 0.0,
+          "edge_count": 0,
+          "node_count": 2,
+          "pattern_count": 0,
+          "timestamp": 2,
+          "total_activation": 2.0
+        },
+        "new_patterns": [],
+        "q_seeding_branches": [
+          {
+            "branch_id": 0,
+            "phase": 4.633374329433223,
+            "probability": 0.5031151664408704,
+            "value": 0
+          },
+          {
+            "branch_id": 1,
+            "phase": 0.8248495875596836,
+            "probability": 0.7302947491429953,
+            "value": 1
+          },
+          {
+            "branch_id": 2,
+            "phase": 5.856840598647857,
+            "probability": 0.9144900637909719,
+            "value": 1
+          }
+        ],
+        "semantic_axis": 0
+      },
+      "text": "blue moon"
+    },
+    {
+      "from": "amber fox",
+      "op": "relate",
+      "relation": "Similarity",
+      "to": "blue moon",
+      "weight": 0.8
+    },
+    {
+      "activated": [
+        [
+          0,
+          1.0
+        ],
+        [
+          1,
+          0.4
+        ]
+      ],
+      "op": "activate",
+      "text": "amber fox"
+    },
+    {
+      "op": "query",
+      "result": {
+        "matches": [
+          [
+            0,
+            5,
+            {
+              "activation_history": [
+                [
+                  0,
+                  1.0
+                ],
+                [
+                  1,
+                  1.0
+                ],
+                [
+                  3,
+                  1.0
+                ],
+                [
+                  4,
+                  1.0
+                ]
+              ],
+              "amplitude": {
+                "im": 0.0,
+                "re": 1.0
+              },
+              "id": 0,
+              "label": "amber fox",
+              "metadata": {},
+              "semantic_axis": 1,
+              "vre_embedding": [
+                1,
+                40,
+                2,
+                5,
+                90
+              ]
+            }
+          ],
+          [
+            1,
+            1,
+            {
+              "activation_history": [
+                [
+                  1,
+                  1.0
+                ],
+                [
+                  2,
+                  1.0
+                ],
+                [
+                  3,
+                  1.0
+                ],
+                [
+                  4,
+                  0.4
+                ]
+              ],
+              "amplitude": {
+                "im": 0.0,
+                "re": 0.4
+              },
+              "id": 1,
+              "label": "blue moon",
+              "metadata": {},
+              "semantic_axis": 2,
+              "vre_embedding": [
+                2,
+                30,
+                21,
+                5,
+                0
+              ]
+            }
+          ]
+        ],
+        "query": "amber fox",
+        "subgraph_edges": [
+          {
+            "activation_count": 0,
+            "confidence": 0.5,
+            "created_at": 3,
+            "last_activated": 3,
+            "metadata": {},
+            "relation": "Similarity",
+            "source": 0,
+            "target": 1,
+            "weight": 0.8
+          }
+        ],
+        "subgraph_nodes": [
+          {
+            "activation_history": [
+              [
+                0,
+                1.0
+              ],
+              [
+                1,
+                1.0
+              ],
+              [
+                3,
+                1.0
+              ],
+              [
+                4,
+                1.0
+              ]
+            ],
+            "amplitude": {
+              "im": 0.0,
+              "re": 1.0
+            },
+            "id": 0,
+            "label": "amber fox",
+            "metadata": {},
+            "semantic_axis": 1,
+            "vre_embedding": [
+              1,
+              40,
+              2,
+              5,
+              90
+            ]
+          },
+          {
+            "activation_history": [
+              [
+                1,
+                1.0
+              ],
+              [
+                2,
+                1.0
+              ],
+              [
+                3,
+                1.0
+              ],
+              [
+                4,
+                0.4
+              ]
+            ],
+            "amplitude": {
+              "im": 0.0,
+              "re": 0.4
+            },
+            "id": 1,
+            "label": "blue moon",
+            "metadata": {},
+            "semantic_axis": 2,
+            "vre_embedding": [
+              2,
+              30,
+              21,
+              5,
+              0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "graph": {
+        "edges": [
+          {
+            "activation_count": 0,
+            "confidence": 0.5,
+            "created_at": 3,
+            "last_activated": 3,
+            "metadata": {},
+            "relation": "Similarity",
+            "source": 0,
+            "target": 1,
+            "weight": 0.8
+          }
+        ],
+        "metrics": {
+          "avg_degree": 1.0,
+          "clustering_coefficient": 0.0,
+          "edge_count": 1,
+          "node_count": 2,
+          "pattern_count": 0,
+          "timestamp": 4,
+          "total_activation": 1.4
+        },
+        "nodes": [
+          {
+            "activation_history": [
+              [
+                0,
+                1.0
+              ],
+              [
+                1,
+                1.0
+              ],
+              [
+                3,
+                1.0
+              ],
+              [
+                4,
+                1.0
+              ]
+            ],
+            "amplitude": {
+              "im": 0.0,
+              "re": 1.0
+            },
+            "id": 0,
+            "label": "amber fox",
+            "metadata": {},
+            "semantic_axis": 1,
+            "vre_embedding": [
+              1,
+              40,
+              2,
+              5,
+              90
+            ]
+          },
+          {
+            "activation_history": [
+              [
+                1,
+                1.0
+              ],
+              [
+                2,
+                1.0
+              ],
+              [
+                3,
+                1.0
+              ],
+              [
+                4,
+                0.4
+              ]
+            ],
+            "amplitude": {
+              "im": 0.0,
+              "re": 0.4
+            },
+            "id": 1,
+            "label": "blue moon",
+            "metadata": {},
+            "semantic_axis": 2,
+            "vre_embedding": [
+              2,
+              30,
+              21,
+              5,
+              0
+            ]
+          }
+        ],
+        "patterns": []
+      },
+      "op": "snapshot"
+    }
+  ],
+  "graph": {
+    "edges": [
+      {
+        "activation_count": 0,
+        "confidence": 0.5,
+        "created_at": 3,
+        "last_activated": 3,
+        "metadata": {},
+        "relation": "Similarity",
+        "source": 0,
+        "target": 1,
+        "weight": 0.8
+      }
+    ],
+    "metrics": {
+      "avg_degree": 1.0,
+      "clustering_coefficient": 0.0,
+      "edge_count": 1,
+      "node_count": 2,
+      "pattern_count": 0,
+      "timestamp": 4,
+      "total_activation": 1.4
+    },
+    "nodes": [
+      {
+        "activation_history": [
+          [
+            0,
+            1.0
+          ],
+          [
+            1,
+            1.0
+          ],
+          [
+            3,
+            1.0
+          ],
+          [
+            4,
+            1.0
+          ]
+        ],
+        "amplitude": {
+          "im": 0.0,
+          "re": 1.0
+        },
+        "id": 0,
+        "label": "amber fox",
+        "metadata": {},
+        "semantic_axis": 1,
+        "vre_embedding": [
+          1,
+          40,
+          2,
+          5,
+          90
+        ]
+      },
+      {
+        "activation_history": [
+          [
+            1,
+            1.0
+          ],
+          [
+            2,
+            1.0
+          ],
+          [
+            3,
+            1.0
+          ],
+          [
+            4,
+            0.4
+          ]
+        ],
+        "amplitude": {
+          "im": 0.0,
+          "re": 0.4
+        },
+        "id": 1,
+        "label": "blue moon",
+        "metadata": {},
+        "semantic_axis": 2,
+        "vre_embedding": [
+          2,
+          30,
+          21,
+          5,
+          0
+        ]
+      }
+    ],
+    "patterns": []
+  }
+}

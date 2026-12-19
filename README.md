@@ -1,18 +1,22 @@
-# VRE Consciousness Benchmark
+# VRE tokenizer and consciousness study
 
-A Rust CLI that runs the existing `photonic-vre` tokenizer and `photonic-qminsky` Consciousness Register on a JSON case set. It outputs token vectors, graph retrieval rankings, and exact/substring baseline results. It imports the upstream crates via local path dependencies; it does not copy their implementations.
+An inspectable Rust study harness for the existing VRE gematria tokenizer and Consciousness Register. The ordered JSON operations let you tokenize text, add concepts through the VRE → Consciousness → Q-Minsky interface, relate nodes explicitly, spread activation, query, run dream cycles, and inspect graph snapshots. The implementation lives in the upstream `photonic-vre` and `photonic-qminsky` crates; this package calls those implementations rather than reproducing them.
 
-## Run
+Run with Rust/Cargo and the sibling `Photonic-research/photonic-core` source tree:
 
-From this directory (with Rust/Cargo installed and the sibling `Photonic-research/photonic-core` tree present):
+    cargo test --offline
+    cargo run --offline -- study examples/study.json examples/study-result.json
 
-```sh
-cargo test --offline
-cargo run --offline -- run examples/cases.json examples/report.json
-```
+`examples/study.json` shows the operation format. `study` takes an input JSON file and output JSON file. `seed` defaults to 42 and `max_concepts` to 5000. Operations run in order:
 
-Input is an array of `{ "concept": "...", "query": "...", "relevant": ["..."] }`. Each unique concept is added to one register before queries run. The output JSON records the input relevance labels but does not infer or score their correctness. `exact` and `substring` are case-insensitive baseline matches; `vre` is the upstream graph query's token-position match ranking (ties sorted by label for stable JSON). All results are software outputs.
+- `tokenize`: `text` → full proactive VRE tokenization, semantic axis, cache key, Q-Minsky parameters.
+- `add`: `text` → process through the original integrated interface, including graph activation and Q-Minsky branches.
+- `relate`: `from`, `to`, `relation`, `weight` → directed edge. Relation is a Rust enum name (`Similarity`, `Causes`, `Composes`, `Analogous`, `Contrasts`, `Cooccurs`).
+- `activate`: `text`, `initial`, `depth` → spreading activation.
+- `query`: `text` → original graph query response.
+- `dream`: `cycles` → original register's dream traces.
+- `snapshot`: graph nodes, edges, patterns, and metrics at that point.
 
-The local dependency path in `Cargo.toml` assumes this repository lives at `/mnt/c/Users/ccoulter/Documents/GitHub/vre-consciousness-benchmark` and the upstream workspace at `/mnt/c/Users/ccoulter/Photonic-research/photonic-core`. Adjust those paths on another machine. No network service or credentials are used.
+The output includes each event and a final graph with node token embeddings, amplitude and activation history, and edge metadata. The example invocation produced 7 events, 2 nodes, and 1 edge.
 
-The example run writes `examples/report.json`. Current upstream dependencies emit compiler warnings; the benchmark tests still pass.
+This repo currently uses local path dependencies in `Cargo.toml`, so a clone alone cannot compile without the upstream source tree at the corresponding relative location. The upstream crates emit compiler warnings. No external API or credentials are required.
